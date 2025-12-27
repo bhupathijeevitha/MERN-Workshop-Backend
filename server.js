@@ -3,7 +3,7 @@ const app = express();
 const mongoose = require("mongoose");
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
-require('dotenv').config()
+const dotenv=require('dotenv').config()
 
 app.use(express.json());
 
